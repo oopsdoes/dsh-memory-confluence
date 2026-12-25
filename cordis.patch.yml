@@ -1,0 +1,5 @@
+# dsh-memory-confluence 的挂载行。
+# name 必须等于 package.json 的 name，loader 按该名解析。
+- insert:
+    - id: dsh-memory-confluence
+      name: dsh-memory-confluence

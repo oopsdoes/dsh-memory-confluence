@@ -1,0 +1,43 @@
+{
+  "name": "dsh-memory-confluence",
+  "version": "0.2.0",
+  "description": "DSH 记忆汇流：自动探测并可手动添加 DS Bot / WorkBuddy / Claude Code / Codex / Pi / ZCode / Qoder 等本地记忆目录，只读报告差异；导入统一记忆包；插件内可配置定时扫描。最终只写本地记忆台。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["dsh", "dsh-plugin", "memory", "记忆", "汇流"],
+  "license": "MIT",
+  "homepage": "https://github.com/oopsdoes/dsh-memory-confluence#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oopsdoes/dsh-memory-confluence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/oopsdoes/dsh-memory-confluence/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  }
+}
